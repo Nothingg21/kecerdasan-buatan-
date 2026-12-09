@@ -1,0 +1,16 @@
+streamlit
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+wordcloud
+youtube-comment-downloader
+yt-dlp
+python-dateutil
+requests
